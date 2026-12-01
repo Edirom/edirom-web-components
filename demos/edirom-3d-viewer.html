@@ -39,6 +39,15 @@
             src:        URL of the X3D file to render (changing it loads the new scene)
             x-ite-url:  URL of the X_ITE ES module (only effective before attach;
                         defaults to a pinned CDN version)
+            viewpoint:  viewpoint to bind, by DEF name, description or index
+
+            Trigger attributes — any VALUE CHANGE fires the action, so enter a
+            different value each time (e.g. 1, 2, 3 …):
+            triggerviewall:         fit the whole scene into view
+            triggerresetview:       back to the first viewpoint
+            triggerplay:            start/resume animations (the sample animates!)
+            triggerpause:           pause animations
+            triggerresetanimation:  rewind to the start (paused)
 
             Sizing is pure CSS: the element fills its container.
 
@@ -49,9 +58,16 @@
             Download one and point src at it, or paste any reachable X3D URL
             into the src setter.
         -->
+        <!-- attributes listed here get a setter field in the demo wrapper -->
         <edirom-3d-viewer
             id="viewer"
-            src="sample-data/edirom-3d-viewer/p1-actors-all_opt.x3d">
+            src="sample-data/edirom-3d-viewer/p1-actors-all_opt.x3d"
+            viewpoint=""
+            triggerviewall=""
+            triggerresetview=""
+            triggerplay=""
+            triggerpause=""
+            triggerresetanimation="">
         </edirom-3d-viewer>
     </edirom-web-component-demo>
 
