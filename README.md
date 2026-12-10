@@ -26,7 +26,6 @@ The [demo pages](https://edirom.github.io/edirom-web-components/) show how the c
 | [edirom-text-viewer](https://github.com/Edirom/edirom-text-viewer) | Displays HTML text content in a scrollable container | – | ✓ | – |
 | [edirom-verovio-renderer](https://github.com/Edirom/edirom-verovio-renderer) | Renders MEI as SVG using [Verovio](https://www.verovio.org) | ✓ (Verovio rendering) | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-verovio-renderer.html) |
 | [edirom-video-player](https://github.com/Edirom/edirom-video-player) | Video player | – | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-video-player.html) |
-| [edirom-web-socket-connector](https://github.com/Edirom/edirom-web-socket-connector) | WebSocket connection with status display | – | – | – |
 | [edirom-window](https://github.com/Edirom/edirom-window) | Creates and displays windows using the [WinBox library](https://nextapps-de.github.io/winbox/) | – | – | [navigation](https://edirom.github.io/edirom-web-components/demos/navigation/index.html), [sample actions](https://edirom.github.io/edirom-web-components/demos/windows-sample-actions.html) |
 
 ✓ = used, – = not used (yet).
