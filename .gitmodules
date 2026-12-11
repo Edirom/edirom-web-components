@@ -14,12 +14,6 @@
 [submodule "edirom-video-player"]
 	path = edirom-video-player
 	url = https://github.com/Edirom/edirom-video-player.git
-[submodule "edirom-concordance-navigator"]
-	path = edirom-concordance-navigator
-	url = https://github.com/Edirom/edirom-concordance-navigator
-[submodule "edirom-web-socket-connector"]
-	path = edirom-web-socket-connector
-	url = https://github.com/Edirom/edirom-web-socket-connector
 [submodule "edirom-web-component-demo"]
 	path = edirom-web-component-demo
 	url = https://github.com/Edirom/edirom-web-component-demo.git
@@ -29,3 +23,9 @@
 [submodule "edirom-3d-viewer"]
 	path = edirom-3d-viewer
 	url = https://github.com/Edirom/edirom-3d-viewer
+[submodule "edirom-desktop"]
+	path = edirom-desktop
+	url = https://github.com/Edirom/edirom-desktop.git
+[submodule "edirom-controls"]
+	path = edirom-controls
+	url = https://github.com/Edirom/edirom-controls.git

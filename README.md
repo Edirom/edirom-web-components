@@ -1,45 +1,44 @@
 ![GitHub License](https://img.shields.io/github/license/Edirom/edirom-web-components)
 
-# Demonstrators for web components
+# Edirom Web Components
 
-On [this page](https://edirom.github.io/edirom-web-components/), the web components developed in the Edirom Online Reloaded project are intended to be used in the Edirom Online, but since they are completely independent modules they can be (re-)used in other contexts and web applications as well. 
+This repository gives an overview of the web components developed for [Edirom Online](https://github.com/Edirom/Edirom-Online) and [Edirom Mobile](https://github.com/Edirom/edirom-mobile). They are step by step replacing the ExtJS parts of the [Edirom Online Frontend](https://github.com/Edirom/Edirom-Online-Frontend). Since they are independent modules, they can be (re-)used in other contexts and web applications as well.
 
-For demonstration purposes the components are cloned into this repository as submodules and are inserted in HTML files which show how the components look like and how internal and external interaction works.
- 
-## Edirom Audio Player
+The [demo pages](https://edirom.github.io/edirom-web-components/) show how the components look and how internal and external interaction works. In most demos, external interaction with a component is demonstrated by HTML forms.
 
-This web component implements an audio player based on the HTML5 audio facility. It can be tested here, external interaction with the component is demonstrated by HTML forms: [demo page](https://edirom.github.io/edirom-web-components/demos/edirom-audio-player.html)
+## Overview
 
-Further conceptual and technical information can be found on the [submodule page of the component](https://edirom.github.io/edirom-web-components/edirom-audio-player/). 
+| Component | Purpose | Edirom Online | Edirom Mobile | Demo |
+|---|---|---|---|---|
+| [edirom-3d-viewer](https://github.com/Edirom/edirom-3d-viewer) | Renders 3D scenes (primarily X3D) using [X_ITE](https://create3000.github.io/x_ite/) | ✓ (3D view) | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-3d-viewer.html) |
+| [edirom-annotation-view](https://github.com/Edirom/edirom-annotation-view) | List of annotations and detail view of a single annotation with source previews | – | ✓ | – |
+| [edirom-audio-player](https://github.com/Edirom/edirom-audio-player) | Audio player based on HTML5 audio | ✓ (audio view) | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-audio-player.html) |
+| [edirom-authentication](https://github.com/Edirom/edirom-authentication) | Handles authentication in the Edirom Online Frontend | – | – | – |
+| [edirom-concordance-navigator](https://github.com/Edirom/edirom-concordance-navigator) | Navigation through concordances, i.e. corresponding passages across the sources of a work | ✓ (concordance navigator) | ✓ | – |
+| [edirom-connected-workspace](https://github.com/Edirom/edirom-connected-workspace) | Connects several devices in a shared session via WebSocket | ✓ | ✓ | – |
+| [edirom-controls](https://github.com/Edirom/edirom-controls) | Control bar and small control widgets (button, select, spin box, …) for views | – | ✓ | [demo](https://edirom.github.io/edirom-web-components/edirom-controls/demo/) |
+| [edirom-core-web-components](https://github.com/Edirom/edirom-core-web-components) | Small core components used by other components, e.g. `<edirom-icon>` | ✓ | ✓ | – |
+| [edirom-desktop](https://github.com/Edirom/edirom-desktop) | Desktop shell with top bar and task bar | ✓ (desktop) | – | [demo](https://edirom.github.io/edirom-web-components/edirom-desktop/demo/) |
+| [edirom-image-viewer](https://github.com/Edirom/edirom-image-viewer) | Displays IIIF images using [OpenSeadragon](https://openseadragon.github.io) | in progress | ✓ | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-image-viewer.html) |
+| [edirom-keycloak-handler](https://github.com/Edirom/edirom-keycloak-handler) | Keycloak authentication (`<keycloak-handler>`) | ✓ (optional) | – | – |
+| [edirom-navigator](https://github.com/Edirom/edirom-navigator) | Hierarchical navigation menu for browsing editions | ✓ (navigator) | ✓ | – |
+| [edirom-qr-code-scanner](https://github.com/Edirom/edirom-qr-code-scanner) | Scans QR codes from a live camera feed | ✓ (via concordance navigator) | ✓ | – |
+| [edirom-text-viewer](https://github.com/Edirom/edirom-text-viewer) | Displays HTML text content in a scrollable container | – | ✓ | – |
+| [edirom-verovio-renderer](https://github.com/Edirom/edirom-verovio-renderer) | Renders MEI as SVG using [Verovio](https://www.verovio.org) | ✓ (Verovio rendering) | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-verovio-renderer.html) |
+| [edirom-video-player](https://github.com/Edirom/edirom-video-player) | Video player | – | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-video-player.html) |
+| [edirom-window](https://github.com/Edirom/edirom-window) | Creates and displays windows using the [WinBox library](https://nextapps-de.github.io/winbox/) | – | – | [navigation](https://edirom.github.io/edirom-web-components/demos/navigation/index.html), [sample actions](https://edirom.github.io/edirom-web-components/demos/windows-sample-actions.html) |
 
-## Edirom Verovio Renderer
+✓ = used, – = not used (yet).
+Details on usage, attributes and events can be found in the README of each component's repository.
 
-This web component implements an MEI renderer based on Verovio. It can be tested here, external interaction with the component is demonstrated by HTML forms: [demo page](https://edirom.github.io/edirom-web-components/demos/edirom-verovio-renderer.html)
+## How this repository works
 
-Further conceptual and technical information can be found on the [submodule page of the component](https://edirom.github.io/edirom-web-components/edirom-verovio-renderer/). 
+Components that have a demo on this site are included as git submodules, because the demo pages load the components' JavaScript files from there. Components without a demo are only listed in the table above.
 
+Some components bring their own demo in their repository (e.g. `demo/index.html` in [edirom-desktop](https://github.com/Edirom/edirom-desktop) and [edirom-controls](https://github.com/Edirom/edirom-controls)). Including them as submodules publishes these demos here as well.
 
-## Edirom 3D Viewer
+The helper component [edirom-web-component-demo](https://github.com/Edirom/edirom-web-component-demo) is used to build several of the demo pages.
 
-This web component renders 3D scenes (primarily X3D) using the [X_ITE](https://create3000.github.io/x_ite/) library. It can be tested here, external interaction with the component is demonstrated by HTML forms: [demo page](https://edirom.github.io/edirom-web-components/demos/edirom-3d-viewer.html)
+## Related repositories
 
-Further conceptual and technical information can be found on the [submodule page of the component](https://edirom.github.io/edirom-web-components/edirom-3d-viewer/).
-
-## Edirom Image Viewer
-
-This web component displays IIIF tile sources using openseadragon library. It can be tested here, external interaction with the component is demonstrated by HTML forms: [demo page](https://edirom.github.io/edirom-web-components/demos/edirom-image-viewer.html)
-
-Further conceptual and technical information can be found on the [submodule page of the component](https://edirom.github.io/edirom-web-components/edirom-image-viewer/). 
-
-
-
-## Edirom Windows
-
-This web component displays and creates new windows using the [winbox library](https://nextapps-de.github.io/winbox/). It can be tested here, external interaction with the component is demonstrated by different methods:
-* navigation menu opens new windows (incl. web components for audio player, verovio rendering, and openseadragon image viewing): [navigation demo page](https://edirom.github.io/edirom-web-components/demos/navigation/index.html)
-* buttons with sample actions: [sample actions demo page](https://edirom.github.io/edirom-web-components/demos/windows-sample-actions.html)
-
-Further conceptual and technical information can be found on the [submodule page of the component](https://edirom.github.io/edirom-web-components/edirom-window/). 
-
-
-
+- [edirom-ws-server](https://github.com/Edirom/edirom-ws-server): WebSocket relay server used by edirom-connected-workspace
