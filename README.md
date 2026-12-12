@@ -24,7 +24,7 @@ The [demo pages](https://edirom.github.io/edirom-web-components/) show how the c
 | [edirom-image-viewer](https://github.com/Edirom/edirom-image-viewer) | Displays IIIF images using [OpenSeadragon](https://openseadragon.github.io) | in progress | ✓ | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-image-viewer.html) |
 | [edirom-keycloak-handler](https://github.com/Edirom/edirom-keycloak-handler) | Keycloak authentication (`<keycloak-handler>`) | ✓ (optional) | – | – |
 | [edirom-navigator](https://github.com/Edirom/edirom-navigator) | Hierarchical navigation menu for browsing editions | ✓ (navigator) | ✓ | – |
-| [edirom-qr-code-scanner](https://github.com/Edirom/edirom-qr-code-scanner) | Scans QR codes from a live camera feed | ✓ (via concordance navigator) | ✓ | – |
+| [edirom-qr-code-scanner](https://github.com/Edirom/edirom-qr-code-scanner) | Scans QR codes from a live camera feed | – (bundled, not enabled) | ✓ | – |
 | [edirom-text-viewer](https://github.com/Edirom/edirom-text-viewer) | Displays HTML text content in a scrollable container | – | ✓ | – |
 | [edirom-verovio-renderer](https://github.com/Edirom/edirom-verovio-renderer) | Renders MEI as SVG using [Verovio](https://www.verovio.org) | ✓ (Verovio rendering) | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-verovio-renderer.html) |
 | [edirom-video-player](https://github.com/Edirom/edirom-video-player) | Video player | – | – | [demo](https://edirom.github.io/edirom-web-components/demos/edirom-video-player.html) |
