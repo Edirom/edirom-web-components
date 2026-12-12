@@ -1,4 +1,6 @@
 ![GitHub License](https://img.shields.io/github/license/Edirom/edirom-web-components)
+[![pages-build-deployment](https://github.com/Edirom/edirom-web-components/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Edirom/edirom-web-components/actions/workflows/pages/pages-build-deployment)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.0-4baaaa.svg)](CODE_OF_CONDUCT.md)
 
 # Edirom Web Components
 
